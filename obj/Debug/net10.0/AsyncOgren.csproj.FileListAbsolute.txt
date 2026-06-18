@@ -1,0 +1,14 @@
+C:\Users\USER\source\repos\async\bin\Debug\net10.0\AsyncOgren.exe
+C:\Users\USER\source\repos\async\bin\Debug\net10.0\AsyncOgren.deps.json
+C:\Users\USER\source\repos\async\bin\Debug\net10.0\AsyncOgren.runtimeconfig.json
+C:\Users\USER\source\repos\async\bin\Debug\net10.0\AsyncOgren.dll
+C:\Users\USER\source\repos\async\bin\Debug\net10.0\AsyncOgren.pdb
+C:\Users\USER\source\repos\async\obj\Debug\net10.0\AsyncOgren.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\async\obj\Debug\net10.0\AsyncOgren.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\async\obj\Debug\net10.0\AsyncOgren.AssemblyInfo.cs
+C:\Users\USER\source\repos\async\obj\Debug\net10.0\AsyncOgren.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\async\obj\Debug\net10.0\AsyncOgren.dll
+C:\Users\USER\source\repos\async\obj\Debug\net10.0\refint\AsyncOgren.dll
+C:\Users\USER\source\repos\async\obj\Debug\net10.0\AsyncOgren.pdb
+C:\Users\USER\source\repos\async\obj\Debug\net10.0\AsyncOgren.genruntimeconfig.cache
+C:\Users\USER\source\repos\async\obj\Debug\net10.0\ref\AsyncOgren.dll

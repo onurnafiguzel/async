@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "AsyncOgren/1.0.0": {
+        "runtime": {
+          "AsyncOgren.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AsyncOgren/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
